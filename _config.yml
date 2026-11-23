@@ -190,6 +190,8 @@ exclude:
   - local
   - log
   - analytics-worker
+  - scripts
+  - SECURITY.md
   - node_modules
   - package.json*
   - Rakefile

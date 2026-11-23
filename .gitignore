@@ -23,3 +23,26 @@ package-lock.json
 analytics-worker/.wrangler/
 analytics-worker/.dev.vars
 analytics-worker/wrangler.toml
+
+# Local credentials, environment files, and private keys
+.env
+.env.*
+!.env.example
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.aws/
+.ssh/
+credentials.json
+service-account*.json
+secrets.json
+secrets.yml
+secrets.yaml
+__pycache__/
